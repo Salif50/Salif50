@@ -1,18 +1,53 @@
-# 💫 About Me:
-development study engineer, data scientist
+## Salif Soumah
 
+**AI & Deep Reinforcement Learning Researcher · R&D Engineer** — Conakry, Guinea
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/leroy-salif ) 
+I design learning systems, from applied research in deep reinforcement learning and large language models to
+production platforms that serve real people. National Programming Champion of Guinea (2023) and valedictorian of
+the University of Labé.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Bulma](https://img.shields.io/badge/bulma-00D0B1?style=for-the-badge&logo=bulma&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![SurrealDB](https://img.shields.io/badge/SurrealDB-FF00A0?style=for-the-badge&logo=surrealdb&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Salif50&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Salif50&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Salif50&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[Website](https://www.xhalif.com) · [LinkedIn](https://www.linkedin.com/in/xhalif) · [YouTube](https://www.youtube.com/@xhalif)
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Salif50&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### Now
+
+- **AI Consultant**, Guinea City of Science & Innovation — AI platform for the Guinean Constitution
+  ([maconstitution.info](https://maconstitution.info)), AI-powered air-quality sensors.
+- **R&D Engineer**, Digitalis SAU — core modules of FUGAS, the national single file for administrative and payroll
+  management; HR module for the National Police; team lead on the Wonkhaii ride-sharing app.
+- **MoSaGiX** — [idx](https://idx.mosagix.com), the identity platform (OpenID Connect) behind the MoSaGiX products.
+- **M.Sc. AI & Data Science**, UKAG.
+
+### Focus
+
+| Area                           | What I work on                                                                         |
+| ------------------------------ | -------------------------------------------------------------------------------------- |
+| Deep reinforcement learning    | policy-gradient and actor-critic methods, DQN family, reward design, multi-agent systems |
+| LLMs and generative AI         | fine-tuning and optimization, retrieval (RAG) and vector search, agents                |
+| Software engineering           | Python, TypeScript, Java, SQL, Dart; Oracle APEX; AI inside business systems           |
+| Cloud and operations           | Oracle Cloud Infrastructure, Linux, Kubernetes, Docker, monitoring                     |
+
+### Selected open work
+
+| Project                                                               | What it is                                                                              |
+| --------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| [PLUTO DB Copilot](https://github.com/Salif50/DBCopilotWhatsAppERP)   | a business agent in WhatsApp over a PostgreSQL ERP: answers, investigates anomalies, acts only after human approval |
+| [PayGuard](https://github.com/Salif50/payguard)                       | mobile-payment simulation in Guinean francs and rule-based fraud detection, as an installable Python library |
+| [Constitution assistant](https://github.com/Salif50/cntllm)           | text and voice assistant that answers questions on the Constitution of Guinea           |
+| [Oracle APEX setup](https://github.com/Salif50/apex)                  | step-by-step installation of Oracle Database, APEX and ORDS                             |
+| [Guinea Open Data API](https://github.com/Salif50/opendata)           | specification of an open-data API on Guinea's regions and prefectures (Django REST)     |
+
+Most of my professional work lives in private repositories.
+
+### Books (in French)
+
+- **AI Builder** — building applications with AI, the way an engineer does.
+- **Guide de Survie Mathématique face à l'IA** — the mathematics needed to understand and build AI.
+- **Du Code à la Production** — the full engineering chain, from frontend to distributed systems, DevOps and SRE.
+
+### Certifications
+
+Stanford Professional Certificate in Artificial Intelligence · MIT AI System Architecture & LLM Applications ·
+Oracle OCI Generative AI Professional · USAII Certified Artificial Intelligence Scientist · CNCF CKAD · Linux
+Foundation LFCS — [all 18 on my website](https://www.xhalif.com/#certifications).
